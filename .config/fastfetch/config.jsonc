@@ -1,0 +1,115 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "kitty",
+    "source": "~/.config/quickshell/imgs/pfp3.png",
+    "width": 34,
+    "height": 17,
+    "padding": {
+      "top": 1,
+      "left": 1,
+      "right": 3
+    }
+  },
+  "display": {
+    "separator": "  ",
+    "color": {
+      "keys": "red",
+      "title": "red"
+    }
+  },
+  "modules": [
+    "break",
+    {
+      "type": "title",
+      "format": "{user-name-colored}@{host-name-colored}"
+    },
+    {
+      "type": "custom",
+      "format": "┌─────────────── Hardware ────────────────┐"
+    },
+    {
+      "type": "cpu",
+      "key": " ├─  ",
+      "keyColor": "38;5;203"
+    },
+    {
+      "type": "gpu",
+      "key": " ├─ 󰍛 ",
+      "keyColor": "38;5;203"
+    },
+    {
+      "type": "memory",
+      "key": " ├─ 󰘚 ",
+      "keyColor": "38;5;203"
+    },
+    {
+      "type": "disk",
+      "folders": "/",
+      "key": " └─ 󰋊 ",
+      "keyColor": "38;5;203"
+    },
+    {
+      "type": "custom",
+      "format": "└─────────────────────────────────────────┘"
+    },
+    {
+      "type": "custom",
+      "format": "┌─────────────── Software ────────────────┐"
+    },
+    {
+      "type": "os",
+      "key": " ├─ 󰌽 ",
+      "keyColor": "38;5;210"
+    },
+    {
+      "type": "kernel",
+      "key": " ├─  ",
+      "keyColor": "38;5;210"
+    },
+    {
+      "type": "wm",
+      "key": " ├─ 󰨇 ",
+      "keyColor": "38;5;210"
+    },
+    {
+      "type": "theme",
+      "key": " ├─ 󰉼 ",
+      "keyColor": "38;5;210"
+    },
+    {
+      "type": "icons",
+      "key": " ├─ 󰀻 ",
+      "keyColor": "38;5;210"
+    },
+    {
+      "type": "terminal",
+      "key": " ├─ 󰞷 ",
+      "keyColor": "38;5;210"
+    },
+    {
+      "type": "shell",
+      "key": " ├─  ",
+      "keyColor": "38;5;210"
+    },
+    {
+      "type": "packages",
+      "key": " ├─ 󰏖 ",
+      "keyColor": "38;5;210"
+    },
+    {
+      "type": "uptime",
+      "key": " └─ 󰅐 ",
+      "keyColor": "38;5;210"
+    },
+    {
+      "type": "custom",
+      "format": "└─────────────────────────────────────────┘"
+    },
+    "break",
+    {
+      "type": "colors",
+      "symbol": "circle"
+    }
+  ]
+}
