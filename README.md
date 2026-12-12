@@ -19,11 +19,24 @@ Linux desktop customization for **Hyprland (Wayland)** + **Kitty** + **Fastfetch
 
 ## Device Screenshots
 
-### Fastfetch in Kitty (Inline Static PNG + Custom Panels)
+### Desktop (Hyprland + Vertical Quickshell Bar)
+![desktop](screenshots/desktop.png)
+
+### Fastfetch in Kitty
 ![fastfetch-kitty](screenshots/fastfetch-kitty.png)
 
-### Scroll-Glitch Fix Verified (Logo Stays Anchored Above Command Output)
-![fastfetch-scroll-fixed](screenshots/fastfetch-scroll-fixed.png)
+### Calendar, Quick Toggles & Notifications Side Panel
+![calendar-sidepanel](screenshots/calendar-sidepanel.png)
+
+### Control Panels (Network / WiFi, Bluetooth, Audio & System)
+
+| Network / WiFi | Bluetooth |
+| :---: | :---: |
+| ![wifi-settings](screenshots/wifi-settings.png) | ![bluetooth-settings](screenshots/bluetooth-settings.png) |
+
+| Sound / Audio | System & Telemetry |
+| :---: | :---: |
+| ![sound-settings](screenshots/sound-settings.png) | ![system-battery-settings](screenshots/system-battery-settings.png) |
 
 ---
 
