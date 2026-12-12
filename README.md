@@ -17,6 +17,16 @@ Linux desktop customization for **Hyprland (Wayland)** + **Kitty** + **Fastfetch
 
 ---
 
+## Device Screenshots
+
+### Fastfetch in Kitty (Inline Static PNG + Custom Panels)
+![fastfetch-kitty](screenshots/fastfetch-kitty.png)
+
+### Scroll-Glitch Fix Verified (Logo Stays Anchored Above Command Output)
+![fastfetch-scroll-fixed](screenshots/fastfetch-scroll-fixed.png)
+
+---
+
 ## Wallpaper Previews
 
 | `suede-topographic.png` | `mountain-twilight.png` |
